@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quinta Mis 4 Amores en El Pato, Buenos Aires. Alquiler de quinta para cumpleaños, eventos, reuniones y fiestas. Consultá disponibilidad y reservá tu fecha.">
+  <meta name="keywords" content="quinta en el pato, alquiler quinta el pato, quinta para eventos buenos aires, quinta para cumpleaños, quinta para fiestas el pato">
+  <meta name="author" content="Quinta Mis 4 Amores">
+  
+  <!-- Open Graph / Meta de Redes Sociales -->
+  <meta property="og:title" content="Quinta Mis 4 Amores - Alquiler para Eventos">
+  <meta property="og:description" content="Alquiler de quinta en El Pato para cumpleaños, fiestas y eventos. Consultá disponibilidad.">
+  <meta property="og:image" content="foto1.jpeg">
+  <meta property="og:type" content="website">
+
+  <title>Quinta Mis 4 Amores | Alquiler de Quinta en El Pato</title>
+
+  <!-- Hojas de estilo y tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icono.jpg">
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header>
+    <nav class="nav">
+      <div class="logo">
+        <a href="index.html">
+          <img src="icono.png" alt="Logo Quinta Mis 4 Amores">
+        </a>
+      </div>
+
+      <div class="menu-icon" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="menu" id="navMenu">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / Banner Principal -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>Disfrutá momentos inolvidables en Quinta<br> <span>"Mis 4 Amores"</span></h1>
+      <p>Ideal para eventos, cumpleaños y reuniones familiares en El Pato.</p>
+      <div class="hero-buttons">
+        <a href="reservas.html" class="btn-primary">Reservar mi fecha</a>
+        <a href="servicios.html" class="btn-secondary">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Bienvenida / Descripción -->
+  <section class="descripcion-inicio">
+    <div class="descripcion-content">
+      <h2>Bienvenido a Quinta "Mis 4 Amores"</h2>
+      <p>Un espacio pensado para celebrar cumpleaños, reuniones familiares y eventos especiales. Disfrutá de nuestra piscina, quincho totalmente equipado y amplios jardines en un ambiente cómodo, privado y seguro.</p>
+      <a href="servicios.html" class="btn-servicios">Conocé todos nuestros servicios →</a>
+    </div>
+  </section>
+
+  <!-- Beneficios / Destacados -->
+  <section class="beneficios">
+    <div class="beneficio-card">
+      <img src="piscina.png" alt="Piscina amplia">
+      <h3>Piscina amplia</h3>
+      <p>Disfrutá de nuestra pileta para grandes y chicos en un espacio seguro.</p>
+    </div>
+    <div class="beneficio-card">
+      <img src="parrilla-de-ladrillo.png" alt="Quincho equipado">
+      <h3>Quincho equipado</h3>
+      <p>Parrilla y espacio techado para tus eventos familiares y reuniones.</p>
+    </div>
+    <div class="beneficio-card">
+      <img src="ecologia.png" alt="Espacios verdes">
+      <h3>Espacios verdes</h3>
+      <p>Amplios jardines para disfrutar del aire libre y la naturaleza.</p>
+    </div>
+    <div class="beneficio-card">
+      <img src="fiesta.png" alt="Ideal para eventos">
+      <h3>Ideal para eventos</h3>
+      <p>Celebraciones de cumpleaños, reuniones y momentos inolvidables.</p>
+    </div>
+  </section>
+
+  <!-- Botones Flotantes (WhatsApp / Instagram) -->
+  <div class="whatsapp-container">
+    <div class="whatsapp-options" id="whatsappOptions">
+      <a href="https://wa.me/5491563834135" target="_blank" rel="noopener">WhatsApp de Leo</a>
+      <a href="https://wa.me/5491533781543" target="_blank" rel="noopener">WhatsApp de Mariana</a>
+    </div>
+
+    <button class="whatsapp-float" id="whatsappBtn" aria-label="Contacto por WhatsApp">
+      <img src="whatsapp.png" alt="WhatsApp">
+    </button>
+
+    <a href="https://instagram.com/mis_cuatro.amores" target="_blank" rel="noopener" class="instagram-float" aria-label="Síguenos en Instagram">
+      <img src="instagram.png" alt="Instagram">
+    </a>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <p>© 2026 Quinta Mis 4 Amores - Todos los derechos reservados</p>
+    <p>El Pato, Provincia de Buenos Aires</p>
+  </footer>
+
+  <!-- Scripts Interactivos -->
+  <script>
+    // Menú Hamburguesa
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+      menuBtn.classList.toggle("open");
+    });
+
+    // Menú Flotante WhatsApp
+    const whatsappBtn = document.getElementById("whatsappBtn");
+    const whatsappOptions = document.getElementById("whatsappOptions");
+
+    whatsappBtn.addEventListener("click", () => {
+      whatsappOptions.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
